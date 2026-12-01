@@ -1,6 +1,17 @@
 name: Publish npm package
 
 on:
+  workflow_call:
+    inputs:
+      tag_name:
+        type: string
+        required: true
+      release_sha:
+        type: string
+        required: true
+      prerelease:
+        type: boolean
+        required: true
   release:
     types: [published]
 
@@ -21,11 +32,15 @@ jobs:
     name: Publish npm package
     runs-on: ubuntu-latest
     needs: check-release
+    env:
+      TAG_NAME: ${{ inputs.tag_name || github.event.release.tag_name }}
+      RELEASE_SHA: ${{ inputs.release_sha || github.sha }}
+      NPM_DIST_TAG: ${{ (inputs.prerelease || github.event.release.prerelease) && 'next' || 'latest' }}
     steps:
       - name: Checkout source code
         uses: actions/checkout@v7
         with:
-          ref: ${{ github.event.release.tag_name }}
+          ref: ${{ env.TAG_NAME }}
       - name: Setup runtime and dependencies
         uses: pnpm/setup@v3
         with:
@@ -34,7 +49,7 @@ jobs:
       - name: Make .d.ts
         run: pnpm make-types
       - name: Publish package
-        run: pnpm publish --no-git-checks --provenance --tag ${{ github.event.release.prerelease && 'next' || 'latest' }} --access public
+        run: pnpm publish --no-git-checks --provenance --tag "${{ env.NPM_DIST_TAG }}" --access public
       - name: Update release PR labels
         env:
           GH_TOKEN: ${{ github.token }}
@@ -42,7 +57,7 @@ jobs:
           set -eu
 
           REPO="${{ github.repository }}"
-          RELEASE_SHA="${{ github.sha }}"
+          RELEASE_SHA="${{ env.RELEASE_SHA }}"
 
           PR_NUMBER="$(gh api -H "Accept: application/vnd.github+json" "repos/$REPO/commits/$RELEASE_SHA/pulls" --jq 'map(select(.merged_at != null)) | sort_by(.merged_at) | last | .number // empty')"
 
