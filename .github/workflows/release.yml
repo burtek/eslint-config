@@ -7,6 +7,7 @@ on:
 permissions:
   id-token: write
   contents: read
+  pull-requests: write
 
 env:
   NODE_VERSION: 26.5
@@ -34,3 +35,21 @@ jobs:
         run: pnpm make-types
       - name: Publish package
         run: pnpm publish --no-git-checks --provenance --tag ${{ github.event.release.prerelease && 'next' || 'latest' }} --access public
+      - name: Update release PR labels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+
+          REPO="${{ github.repository }}"
+          RELEASE_SHA="${{ github.sha }}"
+
+          PR_NUMBER="$(gh api -H "Accept: application/vnd.github+json" "repos/$REPO/commits/$RELEASE_SHA/pulls" --jq 'map(select(.merged_at != null)) | sort_by(.merged_at) | last | .number // empty')"
+
+          if [ -z "$PR_NUMBER" ]; then
+            echo "No merged PR found for commit $RELEASE_SHA; skipping label update."
+            exit 0
+          fi
+
+          gh pr edit "$PR_NUMBER" --repo "$REPO" --remove-label "autorelease: tagged"
+          gh pr edit "$PR_NUMBER" --repo "$REPO" --add-label "autorelease: published"
