@@ -226,16 +226,22 @@ export function prepareConfig({ nextResolver = true } = {}) {
                     semi: true,
                     severity: 'error'
                 }).rules,
-                '@stylistic/array-bracket-newline': 'error',
-                '@stylistic/array-element-newline': ['error', { consistent: true, multiline: true }],
                 '@stylistic/arrow-parens': ['error', 'as-needed'],
                 '@stylistic/brace-style': 'error',
                 '@stylistic/curly-newline': ['error', 'always'],
-                '@stylistic/function-call-argument-newline': ['error', 'consistent'],
                 '@stylistic/function-call-spacing': 'error',
-                '@stylistic/function-paren-newline': ['error', 'consistent'],
                 '@stylistic/indent': ['error', 4],
                 '@stylistic/linebreak-style': ['error', 'unix'],
+                '@stylistic/list-style': [
+                    'error',
+                    {
+                        overrides: {
+                            TSInterfaceBody: {
+                                singleLine: { maxItems: 0 }
+                            }
+                        }
+                    }
+                ],
                 '@stylistic/max-len': [
                     'error',
                     {
@@ -263,18 +269,6 @@ export function prepareConfig({ nextResolver = true } = {}) {
                 '@stylistic/no-extra-semi': 'error',
                 '@stylistic/no-mixed-operators': 'error',
                 '@stylistic/no-multiple-empty-lines': ['error', { max: 2, maxBOF: 0, maxEOF: 0 }],
-                '@stylistic/object-curly-newline': [
-                    'error',
-                    {
-                        ObjectExpression: { multiline: true },
-                        ObjectPattern: { multiline: true },
-                        ImportDeclaration: { multiline: true },
-                        ExportDeclaration: { multiline: true },
-                        TSTypeLiteral: { multiline: true },
-                        TSInterfaceBody: 'always'
-                    }
-                ],
-                '@stylistic/object-property-newline': ['error', { allowAllPropertiesOnSameLine: true }],
                 '@stylistic/quotes': ['error', 'single', { avoidEscape: true, allowTemplateLiterals: 'avoidEscape' }],
                 '@stylistic/semi-style': 'error',
                 '@stylistic/space-before-function-paren': [
