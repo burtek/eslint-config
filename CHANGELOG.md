@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [7.2.1](https://github.com/burtek/eslint-config/compare/v7.2.0...v7.2.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* trigger npm publish on release-please merge ([#904](https://github.com/burtek/eslint-config/issues/904)) ([3d20ff5](https://github.com/burtek/eslint-config/commit/3d20ff594c7dc56c8975775013628382b1afdbac))
+
 ## [7.2.0](https://github.com/burtek/eslint-config/compare/v7.1.3...v7.2.0) (2026-12-01)
 
 
