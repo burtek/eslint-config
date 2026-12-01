@@ -1,0 +1,26 @@
+name: Prepare release
+
+on:
+  push:
+    branches:
+      - master
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  check-release:
+    name: Check release is good and ready
+    uses: ./.github/workflows/check-pr.yml
+
+  release-please:
+    name: Open and update release PR
+    runs-on: ubuntu-latest
+    needs: check-release
+    steps:
+      - id: release
+        uses: googleapis/release-please-action@v5
+        with:
+          config-file: .github/release-please-config.json
+          manifest-file: .github/.release-please-manifest.json
