@@ -2,6 +2,61 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [7.2.0](https://github.com/burtek/eslint-config/compare/v7.1.3...v7.2.0) (2026-12-01)
+
+
+### Features
+
+* **deps:** update dependency typescript-eslint to v8.73.0 - enable `@typescript-eslint/no-unsafe-enum-assignment` ([#864](https://github.com/burtek/eslint-config/issues/864)) ([7218008](https://github.com/burtek/eslint-config/commit/721800862adc2a47994b5f05ee3176739c253d65))
+* migrate deprecated stylistic rules to list-style ([#902](https://github.com/burtek/eslint-config/issues/902)) ([6eb210d](https://github.com/burtek/eslint-config/commit/6eb210d11e3c2825383a29b7ca2313c2a61742c3))
+
+
+### Bug Fixes
+
+* **deps:** update [@eslint-react](https://github.com/eslint-react) monorepo to v5.30.5 ([#863](https://github.com/burtek/eslint-config/issues/863)) ([51b6101](https://github.com/burtek/eslint-config/commit/51b610101e2a59865d844d5f6c78cd2b58b09bd8))
+* **deps:** update [@eslint-react](https://github.com/eslint-react) monorepo to v5.30.6 ([#887](https://github.com/burtek/eslint-config/issues/887)) ([93c2c38](https://github.com/burtek/eslint-config/commit/93c2c3836011704a77158a79d8d3a3a243ec25df))
+* **deps:** update [@eslint-react](https://github.com/eslint-react) monorepo to v5.30.7 ([#897](https://github.com/burtek/eslint-config/issues/897)) ([e62b540](https://github.com/burtek/eslint-config/commit/e62b5401e51d229a5fed433162295ec56f458759))
+* **deps:** update dependency @eslint/json to v2.1.1 ([#869](https://github.com/burtek/eslint-config/issues/869)) ([2718265](https://github.com/burtek/eslint-config/commit/27182658c807ab5ec0dd09b9fd0fb20d920098c0))
+* **deps:** update dependency @next/eslint-plugin-next to ~16.1.0 || ~16.2.0 || ~16.3.0 || ~16.4.0 ([#870](https://github.com/burtek/eslint-config/issues/870)) ([87e70bb](https://github.com/burtek/eslint-config/commit/87e70bb3c593e5be5134714ff400e0a8833cba45))
+* **deps:** update dependency @stylistic/eslint-plugin to v6 ([#886](https://github.com/burtek/eslint-config/issues/886)) ([45415dd](https://github.com/burtek/eslint-config/commit/45415dd768bf30849fb9672febcd689f2025ca1b))
+* **deps:** update dependency eslint-plugin-import-x to v4.18.1 ([#884](https://github.com/burtek/eslint-config/issues/884)) ([b9acd8a](https://github.com/burtek/eslint-config/commit/b9acd8a9533a4faa7028e33a125e991da792addf))
+* **deps:** update dependency eslint-plugin-jest to v29.16.11 ([#871](https://github.com/burtek/eslint-config/issues/871)) ([5496369](https://github.com/burtek/eslint-config/commit/5496369200210ebdbdcbf81dc2e9e2ddcfebac9e))
+* **deps:** update dependency eslint-plugin-jest to v29.17.1 ([#874](https://github.com/burtek/eslint-config/issues/874)) ([75d1a32](https://github.com/burtek/eslint-config/commit/75d1a320bfed98d8bbb9d4e0058c890bcb2c4bc7))
+* **deps:** update dependency eslint-plugin-jest to v29.17.2 ([#895](https://github.com/burtek/eslint-config/issues/895)) ([533ac73](https://github.com/burtek/eslint-config/commit/533ac732db7977fb2b01df1492b516e19dcb6ef1))
+* **deps:** update dependency eslint-plugin-n to v18.5.0 ([#862](https://github.com/burtek/eslint-config/issues/862)) ([440894f](https://github.com/burtek/eslint-config/commit/440894f6b910086cecab5cd928d0939e197d0cfc))
+* **deps:** update dependency eslint-plugin-n to v18.6.0 ([#892](https://github.com/burtek/eslint-config/issues/892)) ([4e4f6a1](https://github.com/burtek/eslint-config/commit/4e4f6a1c656e82b7cf63315e5a5fa3c4c12e013b))
+* **deps:** update dependency eslint-plugin-testing-library to v7.16.3 ([#888](https://github.com/burtek/eslint-config/issues/888)) ([8d37662](https://github.com/burtek/eslint-config/commit/8d37662d55b470ecc9bc16efe289493d5045032e))
+* **deps:** update dependency globals to v17.14.0 ([#867](https://github.com/burtek/eslint-config/issues/867)) ([84080a9](https://github.com/burtek/eslint-config/commit/84080a91e1459845236ab2e1f00725089a811dfa))
+* **deps:** update dependency globals to v17.15.0 ([#903](https://github.com/burtek/eslint-config/issues/903)) ([1d5af7f](https://github.com/burtek/eslint-config/commit/1d5af7ff65ef8cfc5152c1dc08c6697f9d922702))
+* **deps:** update dependency typescript-eslint to v8.74.0 ([#890](https://github.com/burtek/eslint-config/issues/890)) ([3b4bd95](https://github.com/burtek/eslint-config/commit/3b4bd95b316829662d265f1b55d178ba3f40b153))
+
+
+### Chores
+
+* **deps:** bump brace-expansion from 1.1.16 to 1.1.22 ([#881](https://github.com/burtek/eslint-config/issues/881)) ([df18509](https://github.com/burtek/eslint-config/commit/df185094c9a6e095e850fee335df67e055cf1c29))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#898](https://github.com/burtek/eslint-config/issues/898)) ([0c85546](https://github.com/burtek/eslint-config/commit/0c8554613d99fdda5281112906677a8bb3a72a59))
+* **deps:** bump fast-xml-parser from 5.10.1 to 5.12.1 ([#876](https://github.com/burtek/eslint-config/issues/876)) ([de13bcd](https://github.com/burtek/eslint-config/commit/de13bcdb925ed55e783e277b3ff558542f40059c))
+* **deps:** bump source-map-js from 1.2.1 to 1.2.3 ([#875](https://github.com/burtek/eslint-config/issues/875)) ([f3aaaf4](https://github.com/burtek/eslint-config/commit/f3aaaf458d8dae30fdf4f838a5ecb6cdf80bcbcb))
+* **deps:** bump vite from 8.1.5 to 8.3.8 ([#879](https://github.com/burtek/eslint-config/issues/879)) ([1e86fbc](https://github.com/burtek/eslint-config/commit/1e86fbc4ccd0227b61cda6b2963aaafc4ba94793))
+* **deps:** bump zod from 4.4.3 to 4.6.7 ([#878](https://github.com/burtek/eslint-config/issues/878)) ([9e11873](https://github.com/burtek/eslint-config/commit/9e11873b05ef3670def8c4bb76cbcf0ee5fdc9ed))
+* **deps:** update dependency @types/node to v24.19.2 ([#861](https://github.com/burtek/eslint-config/issues/861)) ([65e0f5c](https://github.com/burtek/eslint-config/commit/65e0f5c20c75ac9af8f8c581641599e5f18a950f))
+* **deps:** update dependency @types/node to v24.19.4 ([#893](https://github.com/burtek/eslint-config/issues/893)) ([983f66c](https://github.com/burtek/eslint-config/commit/983f66c7a929d824db06043bdb93a5b5234871b2))
+* **deps:** update dependency @types/node to v26 ([#885](https://github.com/burtek/eslint-config/issues/885)) ([0e03888](https://github.com/burtek/eslint-config/commit/0e03888c6356f1e98404e645e641119e87d53dbe))
+* **deps:** update dependency commit-and-tag-version to v13.2.2 ([#873](https://github.com/burtek/eslint-config/issues/873)) ([25a96ef](https://github.com/burtek/eslint-config/commit/25a96efbcdfd75197ef74e54ea4ed59f73559554))
+* **deps:** update dependency commit-and-tag-version to v13.3.0 ([#882](https://github.com/burtek/eslint-config/issues/882)) ([7b9b7ca](https://github.com/burtek/eslint-config/commit/7b9b7ca58884a75fccbd8ddb25030ac96468d39d))
+* **deps:** update dependency eslint to v10.15.0 ([#868](https://github.com/burtek/eslint-config/issues/868)) ([3d4ccce](https://github.com/burtek/eslint-config/commit/3d4cccef428cf1b6071d82af762a4bdfd6fd670f))
+* **deps:** update dependency eslint to v10.16.0 ([#896](https://github.com/burtek/eslint-config/issues/896)) ([738ec20](https://github.com/burtek/eslint-config/commit/738ec2043c258f6e700b613d6b760e516321ff6f))
+* **deps:** update dependency rimraf to v6.1.4 ([#877](https://github.com/burtek/eslint-config/issues/877)) ([bf19bb6](https://github.com/burtek/eslint-config/commit/bf19bb60515a7c8d46c10f935758c2c55ebd9d5f))
+* **deps:** update dependency semver to v7.8.6 ([#880](https://github.com/burtek/eslint-config/issues/880)) ([bf5cb40](https://github.com/burtek/eslint-config/commit/bf5cb40a4c68b0c8dfde06721a4b90ba8b7e3cde))
+* **deps:** update dependency vitest to v5.0.2 ([#860](https://github.com/burtek/eslint-config/issues/860)) ([07f577c](https://github.com/burtek/eslint-config/commit/07f577c8d6b425f44dd1b600493935e119f9cf36))
+* **deps:** update dependency vitest to v5.0.3 ([#866](https://github.com/burtek/eslint-config/issues/866)) ([418ee33](https://github.com/burtek/eslint-config/commit/418ee3363b3bc49b3583e7e6855885786f42834f))
+* **deps:** update dependency vitest to v5.0.4 ([#872](https://github.com/burtek/eslint-config/issues/872)) ([b42d1e2](https://github.com/burtek/eslint-config/commit/b42d1e28dda0fc1b14df651d1faed40c075532a4))
+* **deps:** update dependency vitest to v5.1.1 ([#883](https://github.com/burtek/eslint-config/issues/883)) ([5ce5357](https://github.com/burtek/eslint-config/commit/5ce5357f4a688cf92dd995980495dea43bf9c3d8))
+* **deps:** update dependency vitest to v5.1.2 ([#894](https://github.com/burtek/eslint-config/issues/894)) ([ab83c96](https://github.com/burtek/eslint-config/commit/ab83c96093b4982258faecfc36d364a8a111e486))
+* **deps:** update pnpm to v12.21.0 ([#865](https://github.com/burtek/eslint-config/issues/865)) ([6d69058](https://github.com/burtek/eslint-config/commit/6d69058516b222f92caa1f0fe64823bf5fdc3d6e))
+* **deps:** update pnpm to v12.25.1 ([#889](https://github.com/burtek/eslint-config/issues/889)) ([b2023d0](https://github.com/burtek/eslint-config/commit/b2023d067de618838cf2fe9e399dc0576369dcfb))
+* migrate release flow to release-please ([#899](https://github.com/burtek/eslint-config/issues/899)) ([c5d06dd](https://github.com/burtek/eslint-config/commit/c5d06dd73648d6ec74964167fca32c0f68de9bd3))
+
 ## [7.1.3](https://github.com/burtek/eslint-config/compare/v7.1.2...v7.1.3) (2026-09-23)
 
 ### Bug Fixes
