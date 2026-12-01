@@ -37,7 +37,6 @@
     "@types/eslint": "^9.6.1",
     "@types/node": "^24.1.0",
     "@types/semver": "^7.5.8",
-    "commit-and-tag-version": "^13.0.0",
     "eslint": "^10.3.0",
     "exit-code": "^1.0.2",
     "jiti": "^2.4.2",
@@ -54,14 +53,7 @@
   "scripts": {
     "lint": "eslint {configs,rules}/**/*.js",
     "make-types": "rimraf types && tsc --project tsconfig.build.json",
-    "test": "vitest run tests/tests.test.ts",
-    "preversion": "pnpm test",
-    "push": "git push --follow-tags",
-    "prerelease": "pnpm test",
-    "release": "commit-and-tag-version --config .versionrc.mjs",
-    "prerelease:alpha": "pnpm test",
-    "release:alpha": "commit-and-tag-version --config .versionrc.alpha.mjs",
-    "changelog:cleanup": "./cleanup-changelog.sh"
+    "test": "vitest run tests/tests.test.ts"
   },
   "homepage": "https://github.com/burtek/eslint-config#readme",
   "bugs": "https://github.com/burtek/eslint-config/issues",
