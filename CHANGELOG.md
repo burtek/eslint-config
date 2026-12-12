@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [7.2.2](https://github.com/burtek/eslint-config/compare/v7.2.1...v7.2.2) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update [@eslint-react](https://github.com/eslint-react) monorepo to v5.30.8 ([#908](https://github.com/burtek/eslint-config/issues/908)) ([950e7f1](https://github.com/burtek/eslint-config/commit/950e7f1729c0c1c5ee9f454d2ada64acaf3ab963))
+* **deps:** update [@eslint-react](https://github.com/eslint-react) monorepo to v5.30.9 ([#922](https://github.com/burtek/eslint-config/issues/922)) ([d54cf7d](https://github.com/burtek/eslint-config/commit/d54cf7d7acb804c434959ec39effae2526384a98))
+* **deps:** update dependency @eslint/json to v2.1.2 ([#913](https://github.com/burtek/eslint-config/issues/913)) ([04af90e](https://github.com/burtek/eslint-config/commit/04af90ef2c23effc6da8ff6e094321f5c999c920))
+* **deps:** update dependency eslint-plugin-jest to v29.17.3 ([#917](https://github.com/burtek/eslint-config/issues/917)) ([e1f00d6](https://github.com/burtek/eslint-config/commit/e1f00d6a1ae324fc59190d4558be4d230ffb914e))
+* **deps:** update dependency eslint-plugin-jest to v29.17.4 ([#918](https://github.com/burtek/eslint-config/issues/918)) ([b6fc837](https://github.com/burtek/eslint-config/commit/b6fc8372184ef0502bfa2114699b37c5a8f51d3f))
+* **deps:** update dependency eslint-plugin-jest to v29.17.5 ([#920](https://github.com/burtek/eslint-config/issues/920)) ([0b31fac](https://github.com/burtek/eslint-config/commit/0b31fac999ad0a8c35e7a14b88f5d3e8442b6c67))
+
+
+### Chores
+
+* **deps:** update dependency @types/node to v26.6.12 ([#919](https://github.com/burtek/eslint-config/issues/919)) ([65782d0](https://github.com/burtek/eslint-config/commit/65782d05edf0bb75970112fc60573862cf50505a))
+* **deps:** update dependency eslint-import-resolver-typescript to v4.4.6 ([#911](https://github.com/burtek/eslint-config/issues/911)) ([fb2496b](https://github.com/burtek/eslint-config/commit/fb2496ba566b54ccecd3cfbbb32c6f096619a67d))
+* **deps:** update dependency eslint-plugin-jsx-a11y-x to v0.2.1 ([#907](https://github.com/burtek/eslint-config/issues/907)) ([21b05bf](https://github.com/burtek/eslint-config/commit/21b05bf2f79e433017a85bd930af3a186e535e2d))
+* fix workflow jobs ordering ([0342741](https://github.com/burtek/eslint-config/commit/03427415402fd674523a9b1e90c7b0ceb8cb0890))
+
 ## [7.2.1](https://github.com/burtek/eslint-config/compare/v7.2.0...v7.2.1) (2026-12-01)
 
 
