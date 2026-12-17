@@ -1,8 +1,8 @@
 import { readdirSync, promises as fs$ } from 'node:fs';
 import { resolve } from 'node:path';
 
-import { defineConfig } from 'eslint/config';
 import { Linter } from 'eslint';
+import { defineConfig } from 'eslint/config';
 
 import { prepareConfig } from '../configs';
 
@@ -23,12 +23,10 @@ describe.each<{
         settings: { jest: { version: 30 } }
     }
 ])('Eslint configs in $modeDesc mode', ({ config: conf, settings }) => {
-    // eslint-disable-next-line @typescript-eslint/no-unsafe-type-assertion
     const config = defineConfig(
         ...prepareConfig({
             jest: conf.jest,
             json: true,
-            lodash: true,
             node: true,
             react: { nextjs: true, a11y: true },
             testingLibrary: true
@@ -54,6 +52,7 @@ describe.each<{
     const files = readdirSync(fixturesPath, { withFileTypes: true }).filter(f => f.isFile() && f.name.startsWith('file-'));
 
     const linter = new Linter({ configType: 'flat' });
+
     beforeAll(async () => {
         // warm up rules
         const content = await fs$.readFile('tests/fixtures/file-test-ts.test.ts', { encoding: 'utf8' });
@@ -80,4 +79,3 @@ describe.each<{
         expect(lintResult).toStrictEqual([]);
     });
 });
-

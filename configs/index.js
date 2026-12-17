@@ -3,7 +3,6 @@ import { defineConfig } from 'eslint/config';
 import { prepareConfig as base } from './base.js';
 import { prepareConfig as jest } from './jest.js';
 import { prepareConfig as json } from './json.js';
-import { prepareConfig as lodash } from './lodash.js';
 import { prepareConfig as node } from './node.js';
 import { prepareConfig as react } from './react.js';
 import { prepareConfig as testingLibrary } from './testing-library.js';
@@ -16,7 +15,6 @@ export const configFactories = {
     base,
     jest,
     json,
-    lodash,
     node,
     react,
     testingLibrary

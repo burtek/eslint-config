@@ -56,7 +56,6 @@ Each key can be set to `true` to enable the config with default options, or to a
 |---|---|---|
 | `jest` | `{ mode?: 'jest' \| 'vitest' }` | Enables Jest / Vitest test linting |
 | `json` | `{ additionalFiles?: { json?: string[], jsonc?: string[], json5?: string[] } }` | Enables JSON / JSONC / JSON5 linting |
-| `lodash` | _(none)_ | Enables Lodash best-practice rules |
 | `node` | _(none)_ | Enables Node.js-specific rules |
 | `react` | `{ a11y?: boolean, nextjs?: boolean }` | Enables React linting, with optional accessibility and Next.js support |
 | `testingLibrary` | _(none)_ | Enables Testing Library and jest-dom rules |
@@ -100,14 +99,6 @@ Options:
 | `additionalFiles.json` | `string[]` | `[]` | Additional glob patterns to treat as strict JSON |
 | `additionalFiles.jsonc` | `string[]` | `[]` | Additional glob patterns to treat as JSONC |
 | `additionalFiles.json5` | `string[]` | `[]` | Additional glob patterns to treat as JSON5 |
-
-#### `lodash`
-
-Applies to all JS and TS files (`**/*.{js,cjs,mjs,jsx,ts,cts,mts,tsx}`).
-
-Plugins: [`eslint-plugin-lodash`](https://www.npmjs.com/package/eslint-plugin-lodash)
-
-No configuration options.
 
 #### `node`
 

@@ -12,16 +12,6 @@ declare module 'eslint-plugin-promise' {
 
     export default plugin;
 }
-
-declare module 'eslint-plugin-lodash' {
-    import type { Rule } from 'eslint';
-
-
-    const plugin: { rules: Record<string, Rule.RuleModule> };
-
-    export default plugin;
-}
-
 declare module 'eslint-plugin-security-node' {
     import type { Linter, Rule } from 'eslint';
 
