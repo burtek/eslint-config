@@ -8,7 +8,7 @@ export function prepareConfig() {
     return defineConfig(
         ...nPlugin.configs['flat/mixed-esm-and-cjs'].map(c => ({
             ...c,
-            files: /** @type {string[]} */(c.files).flatMap(f => [f, f.replace('.js', '.ts')])
+            files: ['**/*.{js,cjs,mjs,ts,cts,mts}']
         })),
         {
             name: 'dtrw:node:base',
