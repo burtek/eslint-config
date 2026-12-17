@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [8.0.0](https://github.com/burtek/eslint-config/compare/v7.2.2...v8.0.0) (2026-12-17)
+
+
+### ⚠ BREAKING CHANGES
+
+* remove lodash config
+
+### Features
+
+* remove lodash config ([ee1f858](https://github.com/burtek/eslint-config/commit/ee1f8583b7cf96ee2fdce2f2ba18709442a91f62))
+
 ## [7.2.2](https://github.com/burtek/eslint-config/compare/v7.2.1...v7.2.2) (2026-12-17)
 
 
