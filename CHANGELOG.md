@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [8.0.1](https://github.com/burtek/eslint-config/compare/v8.0.0...v8.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency eslint-plugin-jest to v29.18.2 ([#926](https://github.com/burtek/eslint-config/issues/926)) ([def9483](https://github.com/burtek/eslint-config/commit/def94837827c83b9974eb6e9a4760edec4d361d2))
+
 ## [8.0.0](https://github.com/burtek/eslint-config/compare/v7.2.2...v8.0.0) (2026-12-17)
 
 
