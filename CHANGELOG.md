@@ -2,6 +2,23 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [8.0.1](https://github.com/burtek/eslint-config/compare/v8.0.0...v8.0.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update [@eslint-react](https://github.com/eslint-react) monorepo to v5.30.10 ([#933](https://github.com/burtek/eslint-config/issues/933)) ([6714074](https://github.com/burtek/eslint-config/commit/67140742cf499b5d2872fa58c93c4d80be6c6826))
+* **deps:** update dependency @stylistic/eslint-plugin to v6.1.1 ([#934](https://github.com/burtek/eslint-config/issues/934)) ([d2f0299](https://github.com/burtek/eslint-config/commit/d2f0299c95b89626c48630886264bc045038a5d7))
+* **deps:** update dependency eslint-plugin-import-x to v4.20.4 ([#928](https://github.com/burtek/eslint-config/issues/928)) ([02ecf1d](https://github.com/burtek/eslint-config/commit/02ecf1dc87d84c654bda64a093293150d260cb4d))
+* **deps:** update dependency eslint-plugin-jest to v29.18.2 ([#926](https://github.com/burtek/eslint-config/issues/926)) ([def9483](https://github.com/burtek/eslint-config/commit/def94837827c83b9974eb6e9a4760edec4d361d2))
+* **deps:** update dependency eslint-plugin-jest to v29.18.3 ([#931](https://github.com/burtek/eslint-config/issues/931)) ([0c0a437](https://github.com/burtek/eslint-config/commit/0c0a43785a4769e87313f9a0088f742f2f6d5f46))
+* **deps:** update dependency globals to v17.15.1 ([#932](https://github.com/burtek/eslint-config/issues/932)) ([0a7e2b0](https://github.com/burtek/eslint-config/commit/0a7e2b068304477a76429d1ff96f8f7e36b2a8f4))
+
+
+### Chores
+
+* **deps:** update dependency rimraf to v6.1.6 ([#929](https://github.com/burtek/eslint-config/issues/929)) ([b796705](https://github.com/burtek/eslint-config/commit/b796705c968b2d66d3e62815e358acfa3d651f49))
+
 ## [8.0.0](https://github.com/burtek/eslint-config/compare/v7.2.2...v8.0.0) (2026-12-17)
 
 
