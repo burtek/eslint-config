@@ -464,6 +464,8 @@ export function prepareConfig({ nextResolver = true } = {}) {
                 '@typescript-eslint/no-useless-default-assignment': 'error',
                 '@typescript-eslint/no-useless-empty-export': 'error',
                 '@typescript-eslint/no-unnecessary-template-expression': 'error',
+                '@typescript-eslint/no-unsafe-operand': 'error',
+                '@typescript-eslint/no-unused-destructure-type-properties': 'error',
                 '@typescript-eslint/no-var-requires': 'error',
                 '@typescript-eslint/no-wrapper-object-types': 'error',
                 '@typescript-eslint/only-throw-error': 'error', // extends no-throw-literal
