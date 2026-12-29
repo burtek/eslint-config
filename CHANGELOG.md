@@ -2,6 +2,29 @@
 
 All notable changes to this project will be documented in this file. See [release-please](https://github.com/googleapis/release-please) for release automation.
 
+## [8.1.0](https://github.com/burtek/eslint-config/compare/v8.0.1...v8.1.0) (2026-12-29)
+
+
+### Features
+
+* **deps:** update dependency typescript-eslint to v8.79.0 and enable new rules ([#942](https://github.com/burtek/eslint-config/issues/942)) ([4b1a68b](https://github.com/burtek/eslint-config/commit/4b1a68b8df74f5cc64b6a39bbc40958c717acf10))
+
+
+### Bug Fixes
+
+* **deps:** update dependency @stylistic/eslint-plugin to v6.1.2 ([#945](https://github.com/burtek/eslint-config/issues/945)) ([87246a2](https://github.com/burtek/eslint-config/commit/87246a29dcb90db61532869bd29ad339240d9205))
+* **deps:** update dependency eslint-plugin-import-x to v4.20.5 ([#941](https://github.com/burtek/eslint-config/issues/941)) ([1c70e3a](https://github.com/burtek/eslint-config/commit/1c70e3a30421ce970b2ee6d2ee12e597d51fd38d))
+* **deps:** update dependency eslint-plugin-jest to v29.18.11 ([#939](https://github.com/burtek/eslint-config/issues/939)) ([ba86b9e](https://github.com/burtek/eslint-config/commit/ba86b9e720eaeadcb315a138e6ae3d07a6bab8ce))
+* **deps:** update dependency eslint-plugin-jest to v29.18.14 ([#940](https://github.com/burtek/eslint-config/issues/940)) ([c57c8d6](https://github.com/burtek/eslint-config/commit/c57c8d63ee8a46a341ac5275ba04b59cd49f1c2c))
+* **deps:** update dependency eslint-plugin-jest to v29.18.15 ([#943](https://github.com/burtek/eslint-config/issues/943)) ([17bcf42](https://github.com/burtek/eslint-config/commit/17bcf42444fca2a85e85409aa0db3408dccf4de0))
+* **deps:** update dependency eslint-plugin-jest to v29.18.8 ([#937](https://github.com/burtek/eslint-config/issues/937)) ([af87284](https://github.com/burtek/eslint-config/commit/af87284ce8eab7eb6a67aaeaf1c60f725035f960))
+
+
+### Chores
+
+* **deps:** change version matching in package.json ([d4e0c73](https://github.com/burtek/eslint-config/commit/d4e0c7395554af7474e95580bee694e9ff028e21))
+* **deps:** update dependency rimraf to v6.1.7 ([#944](https://github.com/burtek/eslint-config/issues/944)) ([9fac3c8](https://github.com/burtek/eslint-config/commit/9fac3c80a499d8bf72182fa6ecd070688c2b45f7))
+
 ## [8.0.1](https://github.com/burtek/eslint-config/compare/v8.0.0...v8.0.1) (2026-12-26)
 
 
