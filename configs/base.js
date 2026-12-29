@@ -409,6 +409,7 @@ export function prepareConfig({ nextResolver = true } = {}) {
                         ignoreTypeIndexes: true
                     }
                 ],
+                '@typescript-eslint/no-misleading-return-type': 'error',
                 '@typescript-eslint/no-misused-new': 'error',
                 '@typescript-eslint/no-misused-promises': [
                     'error',
@@ -464,12 +465,14 @@ export function prepareConfig({ nextResolver = true } = {}) {
                 '@typescript-eslint/no-useless-default-assignment': 'error',
                 '@typescript-eslint/no-useless-empty-export': 'error',
                 '@typescript-eslint/no-unnecessary-template-expression': 'error',
+                '@typescript-eslint/no-unsafe-never': 'error',
                 '@typescript-eslint/no-unsafe-operand': 'error',
                 '@typescript-eslint/no-unused-destructure-type-properties': 'error',
                 '@typescript-eslint/no-var-requires': 'error',
                 '@typescript-eslint/no-wrapper-object-types': 'error',
                 '@typescript-eslint/only-throw-error': 'error', // extends no-throw-literal
                 '@typescript-eslint/parameter-properties': ['error', { prefer: 'parameter-property' }],
+                '@typescript-eslint/prefer-at': 'error',
                 '@typescript-eslint/prefer-destructuring': 'error',
                 '@typescript-eslint/prefer-enum-initializers': 'error',
                 '@typescript-eslint/prefer-find': 'error',
@@ -478,7 +481,7 @@ export function prepareConfig({ nextResolver = true } = {}) {
                 '@typescript-eslint/prefer-includes': 'error',
                 '@typescript-eslint/prefer-literal-enum-member': 'error',
                 '@typescript-eslint/prefer-nullish-coalescing': 'error',
-                '@typescript-eslint/prefer-optional-chain': 'error',
+                '@typescript-eslint/prefer-optional-chain': ['error', { checkIfStatements: true }],
                 '@typescript-eslint/prefer-promise-reject-errors': 'error',
                 '@typescript-eslint/prefer-readonly': 'error',
                 '@typescript-eslint/prefer-reduce-type-parameter': 'error',
@@ -486,6 +489,7 @@ export function prepareConfig({ nextResolver = true } = {}) {
                 '@typescript-eslint/prefer-string-starts-ends-with': ['error', { allowSingleElementEquality: 'always' }],
                 '@typescript-eslint/require-await': 'error',
                 '@typescript-eslint/related-getter-setter-pairs': 'warn',
+                '@typescript-eslint/restrict-comparison-operands': 'error',
                 '@typescript-eslint/restrict-plus-operands': 'error',
                 '@typescript-eslint/restrict-template-expressions': [
                     'error',
