@@ -33,7 +33,8 @@
       "matchUpdateTypes": ["patch"],
       "automerge": true,
       "automergeType": "pr",
-      "ignoreTests": false
+      "ignoreTests": false,
+      "semanticCommitType": "chore"
     },
     {
       "matchUpdateTypes": ["major"],
