@@ -210,8 +210,8 @@ importers:
         specifier: ~4.20.0
         version: 4.20.5(@typescript-eslint/parser@8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(@typescript-eslint/utils@8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))
       eslint-plugin-jest:
-        specifier: ~29.18.15
-        version: 29.18.21(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
+        specifier: ~29.19.0
+        version: 29.19.0(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint-plugin-jest-dom-ya:
         specifier: ~1.0.1
         version: 1.0.1(eslint@10.17.0(jiti@2.7.0))
@@ -1052,8 +1052,8 @@ packages:
       '@testing-library/dom':
         optional: true
 
-  eslint-plugin-jest@29.18.21:
-    resolution: {integrity: sha512-peDucISn4vpT31VN7yyCY2LMnmm4JxAPXG04JXTtBf3Ur3eRzkvCpBSayAYEQwQ5tVmEkOtz9lJR5nQrLjTN3w==}
+  eslint-plugin-jest@29.19.0:
+    resolution: {integrity: sha512-BbIM+ME1tK6aCQjca91D81dwFz/MIr/5b9nHxpu3F3SghrzCD9JhvnRqZeVkaTwTBXfYk3IlIcjb6TpoCAmnEg==}
     engines: {node: ^20.12.0 || ^22.0.0 || >=24.0.0}
     peerDependencies:
       '@typescript-eslint/eslint-plugin': ^8.0.0
@@ -2488,7 +2488,7 @@ snapshots:
       eslint: 10.17.0(jiti@2.7.0)
       requireindex: 1.2.0
 
-  eslint-plugin-jest@29.18.21(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
+  eslint-plugin-jest@29.19.0(@typescript-eslint/eslint-plugin@8.79.0(@typescript-eslint/parser@8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3):
     dependencies:
       '@typescript-eslint/utils': 8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       eslint: 10.17.0(jiti@2.7.0)
